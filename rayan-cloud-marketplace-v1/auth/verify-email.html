@@ -1,0 +1,150 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تأیید آدرس ایمیل — رایان کلود</title>
+  
+
+<link rel="stylesheet" href="../assets/global.css">
+<script>
+(function(){try{var t=localStorage.getItem('rayan_theme');if(t==='dark')document.documentElement.classList.add('dark');else document.documentElement.classList.remove('dark');}catch(e){}})();
+</script>
+
+  
+  
+  
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('rayan_theme');
+        if (saved === 'dark') document.documentElement.classList.add('dark');
+      } catch (e) {}
+    })();
+  </script>
+
+
+<link rel="stylesheet" href="../assets/tailwind-lite.css"></head>
+<body class="bg-light-surface text-light-on-surface dark:bg-dark-surface dark:text-dark-on-surface font-body antialiased transition-colors duration-state-change">
+  <div class="min-h-screen flex flex-col justify-between" data-stitch-vh="min-h-screen===min-h-screen">
+    <header class="w-full max-w-6xl mx-auto px-gutter-md sm:px-gutter-lg py-gutter-md flex items-center justify-between">
+      <a href="login.html" class="flex items-center gap-gutter-sm">
+        <div class="w-10 h-10 rounded-md bg-primary-blue/95 border border-secondary-blue/40 shadow-md shadow-primary-blue/20 flex items-center justify-center text-light-on-primary">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"></path>
+          </svg>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-headline text-title-md" data-design-text-token="title-md">رایان کلود</span>
+          <span class="text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">پلتفرم مدیریت ابری</span>
+        </div>
+      </a>
+
+      <button id="theme-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="تغییر تم روشن و تاریک" class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-low hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface shadow-sm transition-colors">
+        <span id="theme-icon" class="material-symbols-outlined text-[20px]">dark_mode</span>
+      </button>
+    </header>
+
+    <main class="flex-1 flex items-center justify-center px-gutter-md py-gutter-lg">
+      <div class="w-full max-w-[440px] bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant rounded-lg p-gutter-lg sm:p-gutter-xl shadow-sm">
+        <div class="w-12 h-12 mx-auto mb-gutter-md rounded-lg bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container flex items-center justify-center">
+          <span class="material-symbols-outlined text-[24px]">mark_email_unread</span>
+        </div>
+
+        <div class="mb-gutter-lg text-center">
+          <h1 class="font-headline text-headline-md mb-gutter-xs" data-design-text-token="headline-md">تأیید آدرس ایمیل</h1>
+          <p class="text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+            کد تأیید ۶ رقمی به ایمیل زیر ارسال شد:
+          </p>
+          <p class="mt-gutter-xs inline-block px-gutter-md py-1 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface" dir="ltr" data-design-text-token="mono-md">
+            sara.mohammadi@rayancloud.ir
+          </p>
+        </div>
+
+        <!-- Status Banners -->
+        <div id="verify-success" role="status" class="hidden mb-gutter-md p-gutter-md rounded-md bg-light-success-container dark:bg-dark-success-container flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-[20px] text-light-on-success-container dark:text-dark-on-success-container">check_circle</span>
+          <span class="text-body-sm text-light-on-success-container dark:text-dark-on-success-container" data-design-text-token="body-sm">حساب کاربری شما با موفقیت تأیید شد!</span>
+        </div>
+        <div id="verify-error" role="alert" class="hidden mb-gutter-md p-gutter-md rounded-md bg-light-error-container dark:bg-dark-error-container flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-[20px] text-light-on-error-container dark:text-dark-on-error-container">error</span>
+          <span class="text-body-sm text-light-on-error-container dark:text-dark-on-error-container" data-design-text-token="body-sm">کد تأیید باید دقیقاً ۶ رقم باشد.</span>
+        </div>
+
+        <form id="verify-form" novalidate class="flex flex-col gap-gutter-md">
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-md">کد تأیید ۶ رقمی</span>
+            <input id="otp-input" type="text" inputmode="numeric" maxlength="6" dir="ltr" placeholder="123456" class="w-full px-gutter-md py-gutter-sm min-h-12 rounded-md bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant font-mono text-headline-sm text-center tracking-widest text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant/50 focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 transition-colors">
+          </label>
+
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm min-h-12 rounded-md bg-primary-blue/95 hover:bg-primary-blue active:scale-[0.99] backdrop-blur-md border border-secondary-blue/40 text-light-on-primary shadow-lg shadow-primary-blue/20 transition-all">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">تأیید حساب کاربری</span>
+          </button>
+        </form>
+
+        <!-- Resend + Countdown -->
+        <div class="mt-gutter-lg pt-gutter-md border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between">
+          <button id="resend-btn" type="button" disabled class="font-label text-label-md text-light-primary dark:text-dark-secondary disabled:opacity-50 disabled:cursor-not-allowed hover:underline" data-design-text-token="label-md">
+            ارسال مجدد ایمیل تأیید
+          </button>
+          <span id="countdown-badge" class="px-gutter-sm py-1 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container font-mono text-label-md tabular-nums text-light-on-surface-variant dark:text-dark-on-surface-variant" dir="ltr" data-design-text-token="label-md">
+            01:45
+          </span>
+        </div>
+      </div>
+    </main>
+
+    <footer class="w-full max-w-6xl mx-auto px-gutter-md py-gutter-md text-center">
+      <p class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">© ۱۴۰۵ رایان کلود — تمامی حقوق محفوظ است.</p>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var toggleBtn = document.getElementById('theme-toggle');
+      var themeIcon = document.getElementById('theme-icon');
+      function syncIcon() {
+        themeIcon.textContent = document.documentElement.classList.contains('dark') ? '☀' : '☾';
+      }
+      syncIcon();
+      toggleBtn.addEventListener('click', function () {
+        var isDark = document.documentElement.classList.toggle('dark');
+        try { localStorage.setItem('rayan_theme', isDark ? 'dark' : 'light'); } catch (e) {}
+        syncIcon();
+      });
+
+      var seconds = 105;
+      var badge = document.getElementById('countdown-badge');
+      var resendBtn = document.getElementById('resend-btn');
+      var timer = setInterval(function () {
+        if (seconds <= 0) {
+          clearInterval(timer);
+          resendBtn.disabled = false;
+          badge.textContent = '00:00';
+          return;
+        }
+        seconds--;
+        var m = String(Math.floor(seconds / 60)).padStart(2, '0');
+        var s = String(seconds % 60).padStart(2, '0');
+        badge.textContent = m + ':' + s;
+      }, 1000);
+
+      resendBtn.addEventListener('click', function () {
+        seconds = 105;
+        resendBtn.disabled = true;
+      });
+
+      document.getElementById('verify-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        var code = document.getElementById('otp-input').value.trim();
+        var ok = /^\d{6}$/.test(code);
+        document.getElementById('verify-error').classList.toggle('hidden', ok);
+        document.getElementById('verify-success').classList.toggle('hidden', !ok);
+        if (ok) {
+          setTimeout(function () { window.location.href = '../admin/dashboard.html'; }, 800);
+        }
+      });
+    })();
+  </script>
+
+
+<script src="../assets/theme.js"></script></body></html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ورود به حساب کاربری — رایان کلود</title>
+
+
+<link rel="stylesheet" href="../assets/global.css">
+<script>(function(){try{if(localStorage.getItem('rayan_theme')==='dark')document.documentElement.classList.add('dark')}catch(e){}})();</script>
+<style>
+body{background:#f8fafc} .dark body{background:#0b1220}
+.glass-btn{background:linear-gradient(135deg,rgba(37,99,235,.96),rgba(59,130,246,.84));box-shadow:0 8px 24px rgba(37,99,235,.2);backdrop-filter:blur(12px);color:#fff}
+.glass-btn:hover{filter:brightness(1.06);transform:translateY(-1px)}
+</style>
+<link rel="stylesheet" href="../assets/tailwind-lite.css"></head>
+<body class="min-h-screen bg-slate-50 dark:bg-slate-950 text-slate-800 dark:text-slate-100">
+<div class="min-h-screen flex flex-col">
+<header class="w-full flex items-center justify-between px-6 md:px-12 py-5">
+<a href="../index.html" class="flex items-center gap-3"><span class="w-10 h-10 rounded-xl bg-blue-600 text-white grid place-items-center font-bold text-xl">ر</span><span><b class="block text-lg">رایان کلود</b><small class="text-slate-500 dark:text-slate-400">پلتفرم مدیریت ابری</small></span></a>
+<button id="theme-toggle" class="w-10 h-10 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800"><span id="theme-icon" class="material-symbols-outlined">dark_mode</span></button>
+</header>
+<main class="flex-1 flex items-center justify-center px-4 py-10">
+<section class="w-full max-w-md rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-xl p-7 md:p-9">
+<div class="text-center mb-8"><div class="mx-auto mb-4 w-14 h-14 rounded-2xl bg-blue-50 dark:bg-blue-950 text-blue-600 grid place-items-center text-2xl">↗</div><h1 class="text-2xl font-bold mb-2">خوش آمدید</h1><p class="text-sm text-slate-500 dark:text-slate-400">برای ورود، اطلاعات حساب خود را وارد کنید.</p></div>
+<form id="login-form" class="space-y-5">
+<div><label for="login-email" class="block text-sm font-medium mb-2">آدرس ایمیل</label><input id="login-email" type="email" required placeholder="name@example.com" class="w-full rounded-xl border-slate-200 dark:border-slate-700 dark:bg-slate-800 focus:border-blue-500 focus:ring-blue-500"></div>
+<div><div class="flex justify-between mb-2"><label for="login-password" class="text-sm font-medium">رمز عبور</label><a href="forgot-password.html" class="text-sm text-blue-600 hover:underline">فراموشی رمز عبور؟</a></div><input id="login-password" type="password" required placeholder="رمز عبور خود را وارد کنید" class="w-full rounded-xl border-slate-200 dark:border-slate-700 dark:bg-slate-800 focus:border-blue-500 focus:ring-blue-500"></div>
+<div class="flex items-center justify-between text-sm"><label class="flex items-center gap-2"><input type="checkbox" class="rounded border-slate-300 text-blue-600 focus:ring-blue-500"> مرا به خاطر بسپار</label><span id="login-error" class="hidden text-red-500">اطلاعات ورود را بررسی کنید.</span></div>
+<button class="glass-btn w-full rounded-xl py-3 font-semibold transition" type="submit">ورود به حساب کاربری</button>
+</form>
+<div class="relative my-6 text-center"><span class="bg-white dark:bg-slate-900 px-3 text-xs text-slate-400 relative z-10">یا ادامه با</span><div class="absolute inset-x-0 top-1/2 border-t border-slate-200 dark:border-slate-700"></div></div>
+<a href="google.html" class="w-full flex items-center justify-center gap-3 rounded-xl border border-slate-200 dark:border-slate-700 py-3 hover:bg-slate-50 dark:hover:bg-slate-800 transition"><b class="text-lg text-blue-600">G</b><span class="font-medium">ورود با حساب گوگل</span></a>
+<p class="text-center text-sm text-slate-500 dark:text-slate-400 mt-7">حساب کاربری ندارید؟ <a href="register.html" class="text-blue-600 font-semibold hover:underline">ثبت‌نام کنید</a></p>
+</section>
+</main>
+<footer class="text-center py-5 text-xs text-slate-400">© تمامی حقوق برای رایان کلود محفوظ است.</footer>
+</div>
+<script src="../assets/theme.js"></script>
+<script>
+document.getElementById('theme-toggle').addEventListener('click',function(){var dark=document.documentElement.classList.toggle('dark');try{localStorage.setItem('rayan_theme',dark?'dark':'light')}catch(e){}document.getElementById('theme-icon').textContent=dark?'☀':'☾';});
+document.getElementById('login-form').addEventListener('submit',function(e){e.preventDefault();var email=document.getElementById('login-email').value.trim();var password=document.getElementById('login-password').value;var ok=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)&&password.length>0;document.getElementById('login-error').classList.toggle('hidden',ok);if(ok)window.location.href='../admin/dashboard.html';});
+</script>
+</body></html>
