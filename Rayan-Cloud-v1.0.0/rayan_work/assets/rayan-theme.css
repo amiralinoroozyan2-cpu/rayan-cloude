@@ -1,0 +1,44 @@
+/* Rayan Cloud unified marketplace theme */
+:root{--rc-blue:#1769ff;--rc-cyan:#00c9f2;--rc-purple:#7655f5;--rc-emerald:#10cfa4;--rc-ink:#14213d;--rc-muted:#71809b;--rc-bg:#f1f5ff;--rc-border:#e1e9f8;--rc-navy:#101d3a}
+html,body{font-family:Vazirmatn,Tahoma,Arial,sans-serif!important}
+body{background:var(--rc-bg)!important;color:var(--rc-ink);}
+button,a,input,select,textarea{font-family:inherit!important}
+/* Sidebar */
+#admin-sidebar{background:linear-gradient(180deg,#101d3a 0%,#172b50 100%)!important;border:0!important;color:#fff!important;box-shadow:-10px 0 30px rgba(16,29,58,.08)}
+#admin-sidebar>div:first-child>div:first-child{border-color:rgba(255,255,255,.1)!important}
+#admin-sidebar a{color:#dbe7ff!important;border-radius:12px!important}
+#admin-sidebar a[aria-current="page"]{background:linear-gradient(110deg,#1769ff,#368bff)!important;color:#fff!important;box-shadow:0 7px 18px rgba(23,105,255,.25)}
+#admin-sidebar nav a:hover{background:rgba(255,255,255,.1)!important;color:#fff!important}
+#admin-sidebar .text-light-on-surface,#admin-sidebar .text-light-on-surface-variant,#admin-sidebar .text-light-on-primary-container{color:inherit!important}
+#admin-sidebar .border-light-outline-variant{border-color:rgba(255,255,255,.12)!important}
+/* Header and page canvas */
+body>div>div.flex-1>header,body .sticky.top-0{background:rgba(255,255,255,.94)!important;border-color:var(--rc-border)!important;box-shadow:0 3px 16px rgba(34,75,140,.035)}
+main{background:transparent}
+/* Cards and panels */
+.rounded-xl,.rounded-2xl,.rounded-3xl{border-radius:18px!important}
+.bg-light-surface-container-lowest{background:#fff!important}
+.border-light-outline-variant{border-color:var(--rc-border)!important}
+.shadow-sm,.shadow-md,.shadow-lg{box-shadow:0 8px 26px rgba(37,76,145,.07)!important}
+/* Interactive controls */
+.bg-light-primary-container{background:linear-gradient(120deg,#1769ff,#368bff)!important;color:#fff!important}
+.text-light-on-primary-container{color:#fff!important}
+.text-light-primary,.text-primary-blue{color:var(--rc-blue)!important}
+button[class*="bg-primary-blue"],a[class*="bg-primary-blue"]{background:linear-gradient(120deg,#1769ff,#368bff)!important}
+input,select,textarea{border-radius:11px!important;border-color:var(--rc-border)!important}
+input:focus,select:focus,textarea:focus{outline:0!important;border-color:var(--rc-blue)!important;box-shadow:0 0 0 3px rgba(23,105,255,.1)!important}
+table thead{background:#f3f6ff!important}
+table th{color:#536582!important;font-weight:700}
+table tbody tr:hover{background:#f7f9ff!important}
+/* Authentication pages */
+body:has(form) .glass-btn,body:has(form) button[type="submit"]{background:linear-gradient(110deg,#1769ff,#7655f5)!important;color:#fff!important;border:0!important;box-shadow:0 9px 22px rgba(23,105,255,.2)}
+body:has(form) main section{border:1px solid var(--rc-border)!important;box-shadow:0 20px 55px rgba(37,76,145,.12)!important}
+body:has(form) input{min-height:44px}
+/* Dark theme */
+html.dark body{background:#0d1730!important;color:#e8efff!important}
+html.dark body>div>div.flex-1>header,html.dark body .sticky.top-0{background:rgba(16,29,58,.96)!important;border-color:#26395e!important}
+html.dark .bg-light-surface-container-lowest,html.dark body:has(form) main section{background:#152442!important;border-color:#293d63!important}
+html.dark table thead{background:#1d3155!important}
+html.dark table tbody tr:hover{background:#1b2d4d!important}
+html.dark input,html.dark select,html.dark textarea{background:#10203d!important;color:#e8efff!important;border-color:#304568!important}
+/* Responsive polish */
+@media(max-width:640px){#admin-sidebar{width:min(280px,86vw)}main{padding-left:16px!important;padding-right:16px!important}.rounded-xl,.rounded-2xl,.rounded-3xl{border-radius:15px!important}}

@@ -1,0 +1,260 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تنظیمات سایت — رایان کلود</title>
+  
+
+<link rel="stylesheet" href="../assets/global.css">
+<script>
+(function(){try{var t=localStorage.getItem('rayan_theme');if(t==='dark')document.documentElement.classList.add('dark');else document.documentElement.classList.remove('dark');}catch(e){}})();
+</script>
+
+  
+  
+  
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('rayan_theme');
+        if (saved === 'dark') document.documentElement.classList.add('dark');
+      } catch (e) {}
+    })();
+  </script>
+
+
+<link rel="stylesheet" href="../assets/tailwind-lite.css"><link rel="stylesheet" href="../assets/rayan-theme.css"></head>
+<body class="bg-light-surface text-light-on-surface dark:bg-dark-surface dark:text-dark-on-surface font-body antialiased transition-colors duration-state-change">
+  <div class="min-h-screen flex" data-stitch-vh="min-h-screen===min-h-screen">
+    <div id="sidebar-backdrop" class="fixed inset-0 bg-dark-surface/50 z-40 hidden lg:hidden"></div>
+
+    <!-- Right-Aligned RTL Sidebar (Identical Shell) -->
+    <aside id="admin-sidebar" class="fixed lg:static inset-y-0 right-0 z-50 w-[260px] shrink-0 min-h-screen bg-light-surface-container-lowest dark:bg-dark-surface-container-low border-l border-light-outline-variant dark:border-dark-outline-variant flex flex-col justify-between transform translate-x-full lg:translate-x-0 transition-transform duration-surface-enter" data-stitch-vh="min-h-screen===min-h-screen">
+      <div>
+        <div class="h-16 px-gutter-lg flex items-center justify-between border-b border-light-outline-variant dark:border-dark-outline-variant">
+          <a href="../admin/dashboard.html" class="flex items-center gap-gutter-sm">
+            <div class="w-9 h-9 rounded-md bg-primary-blue/95 border border-secondary-blue/40 shadow-md shadow-primary-blue/20 flex items-center justify-center text-light-on-primary">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"></path>
+              </svg>
+            </div>
+            <div class="flex flex-col">
+              <span class="font-headline text-title-md" data-design-text-token="title-md">رایان کلود</span>
+              <span class="text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">پنل مدیریت</span>
+            </div>
+          </a>
+          <button id="close-sidebar" type="button" aria-label="بستن منو" class="lg:hidden w-8 h-8 rounded-md flex items-center justify-center text-light-on-surface-variant"><span class="material-symbols-outlined text-[20px]">close</span></button>
+        </div>
+
+        <nav aria-label="منوی اصلی پنل" class="p-gutter-md flex flex-col gap-1">
+          <a href="../admin/dashboard.html" class="flex items-center gap-gutter-sm px-gutter-md py-2.5 rounded-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container font-label text-label-lg transition-colors">
+            <span class="material-symbols-outlined text-[20px]">dashboard</span>
+            <span data-design-text-token="label-lg">داشبورد اصلی</span>
+          </a>
+          <a href="users.html" class="flex items-center gap-gutter-sm px-gutter-md py-2.5 rounded-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container font-label text-label-lg transition-colors">
+            <span class="material-symbols-outlined text-[20px]">group</span>
+            <span data-design-text-token="label-lg">مدیریت کاربران</span>
+          </a>
+          <a href="roles.html" class="flex items-center gap-gutter-sm px-gutter-md py-2.5 rounded-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container font-label text-label-lg transition-colors">
+            <span class="material-symbols-outlined text-[20px]">admin_panel_settings</span>
+            <span data-design-text-token="label-lg">نقش‌ها و دسترسی‌ها</span>
+          </a>
+          <a href="activity-logs.html" class="flex items-center gap-gutter-sm px-gutter-md py-2.5 rounded-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container font-label text-label-lg transition-colors">
+            <span class="material-symbols-outlined text-[20px]">history</span>
+            <span data-design-text-token="label-lg">گزارش فعالیت‌ها</span>
+          </a>
+          <a href="settings.html" aria-current="page" class="flex items-center gap-gutter-sm px-gutter-md py-2.5 rounded-md bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-lg transition-colors">
+            <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;">settings</span>
+            <span data-design-text-token="label-lg">تنظیمات سایت</span>
+          </a>
+          <a href="profile.html" class="flex items-center gap-gutter-sm px-gutter-md py-2.5 rounded-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container font-label text-label-lg transition-colors">
+            <span class="material-symbols-outlined text-[20px]">account_circle</span>
+            <span data-design-text-token="label-lg">پروفایل مدیر</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="p-gutter-md border-t border-light-outline-variant dark:border-dark-outline-variant">
+        <a href="../auth/login.html" class="flex items-center gap-gutter-sm px-gutter-md py-2.5 rounded-md text-light-error dark:text-dark-error hover:bg-light-error-container/50 dark:hover:bg-dark-error-container/40 font-label text-label-lg transition-colors">
+          <span class="material-symbols-outlined text-[20px]">logout</span>
+          <span data-design-text-token="label-lg">خروج از حساب</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Main Column -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <header class="sticky top-0 z-30 h-16 px-gutter-md sm:px-gutter-lg bg-light-surface-container-lowest/95 dark:bg-dark-surface-container-low/95 backdrop-blur-md border-b border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm flex-1 max-w-md">
+          <button id="open-sidebar" type="button" aria-label="باز کردن منو" class="lg:hidden w-10 h-10 rounded-md border border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-center"><span class="material-symbols-outlined text-[20px]">menu</span></button>
+          <div class="relative flex-1 hidden sm:flex items-center">
+            <span class="material-symbols-outlined absolute right-3 text-[18px] text-light-on-surface-variant pointer-events-none">search</span>
+            <input type="search" placeholder="جست‌وجو در کاربران، گزارش‌ها یا تنظیمات..." class="w-full pr-9 pl-gutter-md py-1.5 min-h-10 rounded-md bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant text-body-sm focus:border-light-primary focus:ring-2 focus:ring-light-primary/20">
+          </div>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm">
+          <button type="button" aria-label="اعلان‌ها" class="relative w-10 h-10 rounded-md bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-center">
+            <span class="material-symbols-outlined text-[20px]">notifications</span>
+            <span class="absolute top-2 left-2 w-2 h-2 rounded-full bg-light-primary dark:bg-dark-secondary"></span>
+          </button>
+          <button id="theme-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="تغییر تم روشن و تاریک" class="w-10 h-10 rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-center">
+            <span id="theme-icon" class="material-symbols-outlined text-[20px]">dark_mode</span>
+          </button>
+          <a href="profile.html" class="flex items-center gap-gutter-sm pr-1 pl-gutter-sm py-1 rounded-full bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant">
+            <img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20128%20128%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20x2%3D%221%22%20y1%3D%220%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%232563eb%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%2360a5fa%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22128%22%20height%3D%22128%22%20rx%3D%2264%22%20fill%3D%22url%28%23g%29%22/%3E%3Ccircle%20cx%3D%2264%22%20cy%3D%2248%22%20r%3D%2223%22%20fill%3D%22%23dbeafe%22/%3E%3Cpath%20d%3D%22M22%20116c4-27%2020-40%2042-40s38%2013%2042%2040%22%20fill%3D%22%23dbeafe%22/%3E%3C/svg%3E" alt="امیرحسین رضایی" class="w-8 h-8 rounded-full object-cover">
+            <div class="hidden md:flex flex-col text-right">
+              <span class="font-label text-label-md leading-tight" data-design-text-token="label-md">امیرحسین رضایی</span>
+              <span class="text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant leading-tight" data-design-text-token="label-sm">مدیر کل</span>
+            </div>
+          </a>
+        </div>
+      </header>
+
+      <main class="flex-1 p-gutter-md sm:p-gutter-lg max-w-[1120px] w-full mx-auto flex flex-col gap-gutter-lg">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+          <div>
+            <h1 class="font-headline text-headline-md" data-design-text-token="headline-md">تنظیمات سایت</h1>
+            <p class="text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">پیکربندی عمومی وب‌سایت، ورود با گوگل، ارسال ایمیل و سیاست‌های امنیتی</p>
+          </div>
+          <button id="save-settings-btn" type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="px-gutter-lg py-gutter-sm min-h-11 rounded-md bg-primary-blue/95 hover:bg-primary-blue backdrop-blur-md border border-secondary-blue/40 text-light-on-primary shadow-lg shadow-primary-blue/20 text-label-lg" data-design-text-token="label-lg">
+            ذخیره همه تنظیمات
+          </button>
+        </div>
+
+        <div id="settings-toast" role="status" class="hidden p-gutter-md rounded-md bg-light-success-container dark:bg-dark-success-container text-light-on-success-container dark:text-dark-on-success-container flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-[20px]">check_circle</span>
+          <span class="text-body-md" data-design-text-token="body-md">تنظیمات با موفقیت ذخیره و در سیستم اعمال شد.</span>
+        </div>
+
+        <!-- General Settings -->
+        <section class="bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant rounded-lg p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+          <h2 class="font-headline text-headline-sm" data-design-text-token="headline-sm">تنظیمات عمومی وب‌سایت</h2>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-label-md" data-design-text-token="label-md">نام وب‌سایت</span>
+              <input type="text" value="رایان کلود" class="px-gutter-md py-gutter-sm min-h-11 rounded-md bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant text-body-md">
+            </label>
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-label-md" data-design-text-token="label-md">تم پیش‌فرض کاربران جدید</span>
+              <select class="px-gutter-md py-gutter-sm min-h-11 rounded-md bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant text-body-md">
+                <option selected>تم روشن (پیش‌فرض)</option>
+                <option>تم تاریک</option>
+              </select>
+            </label>
+          </div>
+          <label class="flex flex-col gap-1">
+            <span class="font-label text-label-md" data-design-text-token="label-md">توضیحات متای وب‌سایت</span>
+            <textarea rows="2" class="px-gutter-md py-gutter-sm rounded-md bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant text-body-md">پلتفرم جامع مدیریت خدمات ابری و احراز هویت سازمانی رایان کلود</textarea>
+          </label>
+          <div class="flex flex-wrap items-center justify-between gap-gutter-md pt-gutter-xs">
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-12 h-12 rounded-md bg-primary-blue/95 flex items-center justify-center text-light-on-primary">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"></path></svg>
+              </div>
+              <div>
+                <p class="font-label text-label-md" data-design-text-token="label-md">لوگوی فعلی وب‌سایت</p>
+                <p class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">فرمت پیشنهادی: SVG یا PNG شفاف</p>
+              </div>
+            </div>
+            <button type="button" class="px-gutter-md py-gutter-sm rounded-md border border-light-outline-variant dark:border-dark-outline-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container text-label-md" data-design-text-token="label-md">تغییر لوگو</button>
+          </div>
+        </section>
+
+        <!-- Registration & Google OAuth Settings -->
+        <section class="bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant rounded-lg p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+          <h2 class="font-headline text-headline-sm" data-design-text-token="headline-sm">ثبت‌نام و ورود با گوگل (Google OAuth 2.0)</h2>
+
+          <div class="flex items-center justify-between py-gutter-sm border-b border-light-outline-variant dark:border-dark-outline-variant">
+            <div>
+              <h3 class="font-title text-title-md" data-design-text-token="title-md">امکان ثبت‌نام کاربران جدید</h3>
+              <p class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">در صورت غیرفعال کردن، فقط مدیران می‌توانند کاربر جدید اضافه کنند.</p>
+            </div>
+            <label class="relative inline-flex items-center cursor-pointer">
+              <input type="checkbox" checked class="sr-only peer">
+              <div class="w-11 h-6 bg-light-surface-container dark:bg-dark-surface-container rounded-full peer peer-checked:bg-primary-blue after:content-[&#39;&#39;] after:absolute after:top-[2px] after:right-[2px] after:bg-light-surface-container-lowest after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:after:-translate-x-5"></div>
+            </label>
+          </div>
+
+          <div class="flex items-center justify-between py-gutter-sm">
+            <div>
+              <h3 class="font-title text-title-md" data-design-text-token="title-md">فعال‌سازی احراز هویت با گوگل</h3>
+              <p class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">اتصال مستقیم به Google Cloud OAuth 2.0</p>
+            </div>
+            <label class="relative inline-flex items-center cursor-pointer">
+              <input type="checkbox" checked class="sr-only peer">
+              <div class="w-11 h-6 bg-light-surface-container dark:bg-dark-surface-container rounded-full peer peer-checked:bg-primary-blue after:content-[&#39;&#39;] after:absolute after:top-[2px] after:right-[2px] after:bg-light-surface-container-lowest after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:after:-translate-x-5"></div>
+            </label>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-label-md" data-design-text-token="label-md">Google Client ID</span>
+              <input type="text" dir="ltr" value="849201482910-rayancloud.apps.googleusercontent.com" class="px-gutter-md py-gutter-sm min-h-11 rounded-md bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant font-mono text-body-sm text-right">
+            </label>
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-label-md" data-design-text-token="label-md">Redirect Callback URI</span>
+              <input type="url" dir="ltr" value="https://panel.rayancloud.ir/api/auth/google/callback" class="px-gutter-md py-gutter-sm min-h-11 rounded-md bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant font-mono text-body-sm text-right">
+            </label>
+          </div>
+        </section>
+
+        <!-- Email & Security Settings -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg">
+          <section class="bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant rounded-lg p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+            <h2 class="font-headline text-headline-sm" data-design-text-token="headline-sm">تنظیمات ارسال ایمیل (SMTP)</h2>
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-label-md" data-design-text-token="label-md">سرور SMTP</span>
+              <input type="text" dir="ltr" value="smtp.rayancloud.ir" class="px-gutter-md py-gutter-sm min-h-11 rounded-md bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant font-mono text-body-sm text-right">
+            </label>
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-label-md" data-design-text-token="label-md">ایمیل فرستنده</span>
+              <input type="email" dir="ltr" value="noreply@rayancloud.ir" class="px-gutter-md py-gutter-sm min-h-11 rounded-md bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant font-mono text-body-sm text-right">
+            </label>
+          </section>
+
+          <section class="bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant rounded-lg p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+            <h2 class="font-headline text-headline-sm" data-design-text-token="headline-sm">تنظیمات امنیتی و حساب‌ها</h2>
+            <div class="flex items-center justify-between py-1">
+              <span class="text-body-md" data-design-text-token="body-md">الزامی بودن تأیید ایمیل پس از ثبت‌نام</span>
+              <input type="checkbox" checked class="w-4 h-4 rounded text-light-primary">
+            </div>
+            <div class="flex items-center justify-between py-1">
+              <span class="text-body-md" data-design-text-token="body-md">مسدودسازی موقت پس از ۵ تلاش ناموفق</span>
+              <input type="checkbox" checked class="w-4 h-4 rounded text-light-primary">
+            </div>
+            <label class="flex flex-col gap-1 pt-1">
+              <span class="font-label text-label-md" data-design-text-token="label-md">مدت اعتبار نشست (دقیقه)</span>
+              <input type="number" dir="ltr" value="120" class="px-gutter-md py-gutter-sm min-h-11 rounded-md bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant tabular-nums text-body-md text-right">
+            </label>
+          </section>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var toggleBtn = document.getElementById('theme-toggle');
+      var themeIcon = document.getElementById('theme-icon');
+      function syncIcon() { themeIcon.textContent = document.documentElement.classList.contains('dark') ? '☀' : '☾'; }
+      syncIcon();
+      toggleBtn.addEventListener('click', function () {
+        var isDark = document.documentElement.classList.toggle('dark');
+        try { localStorage.setItem('rayan_theme', isDark ? 'dark' : 'light'); } catch (e) {}
+        syncIcon();
+      });
+      var sidebar = document.getElementById('admin-sidebar');
+      var backdrop = document.getElementById('sidebar-backdrop');
+      document.getElementById('open-sidebar').addEventListener('click', function () { sidebar.classList.remove('translate-x-full'); backdrop.classList.remove('hidden'); });
+      document.getElementById('close-sidebar').addEventListener('click', function () { sidebar.classList.add('translate-x-full'); backdrop.classList.add('hidden'); });
+      backdrop.addEventListener('click', function () { sidebar.classList.add('translate-x-full'); backdrop.classList.add('hidden'); });
+
+      document.getElementById('save-settings-btn').addEventListener('click', function () {
+        document.getElementById('settings-toast').classList.remove('hidden');
+      });
+    })();
+  </script>
+
+
+<script src="../assets/theme.js"></script></body></html>

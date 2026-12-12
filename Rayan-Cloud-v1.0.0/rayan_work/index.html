@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rayan Cloud | قالب پنل مدیریت</title>
+<link rel="stylesheet" href="assets/global.css"><link rel="stylesheet" href="assets/tailwind-lite.css"><link rel="stylesheet" href="assets/rayan-theme.css">
+<script>(function(){try{if(localStorage.getItem('rayan_theme')==='dark')document.documentElement.classList.add('dark')}catch(e){}})();</script>
+<style>
+.landing{min-height:100vh;background:radial-gradient(circle at 15% 10%,rgba(0,201,242,.12),transparent 28%),radial-gradient(circle at 90% 85%,rgba(118,85,245,.13),transparent 30%),#f1f5ff}
+.dark .landing{background:radial-gradient(circle at 15% 10%,rgba(0,201,242,.09),transparent 28%),radial-gradient(circle at 90% 85%,rgba(118,85,245,.12),transparent 30%),#0d1730}
+.brand-mark{background:linear-gradient(135deg,#00c9f2,#1769ff 60%,#7655f5);box-shadow:0 8px 22px rgba(23,105,255,.25)}
+.link-card{background:#fff;border:1px solid #e1e9f8;border-radius:18px;padding:18px;display:flex;align-items:center;justify-content:space-between;gap:12px;transition:.2s;box-shadow:0 8px 24px rgba(37,76,145,.05)}
+.link-card:hover{transform:translateY(-3px);border-color:#9bbcff;box-shadow:0 14px 28px rgba(37,76,145,.1)}
+.dark .link-card{background:#152442;border-color:#293d63;color:#e8efff}
+.pill{display:inline-flex;padding:6px 11px;border-radius:999px;background:#eaf1ff;color:#1769ff;font-size:12px;font-weight:700}
+.dark .pill{background:#203b6c;color:#cfe0ff}
+</style>
+</head>
+<body class="landing text-slate-800 dark:text-slate-100">
+<main class="max-w-6xl mx-auto px-5 py-10 md:py-16">
+<header class="flex items-center justify-between mb-14">
+<a href="index.html" class="flex items-center gap-3 text-inherit"><span class="brand-mark w-12 h-12 rounded-2xl text-white grid place-items-center text-2xl font-bold">ر</span><span><b class="block text-xl">Rayan Cloud</b><small class="text-slate-500 dark:text-slate-400">قالب پنل مدیریت</small></span></a>
+<button id="theme-toggle" class="w-11 h-11 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700" aria-label="تغییر پوسته">☾</button>
+</header>
+<section class="text-center max-w-3xl mx-auto mb-12">
+<span class="pill mb-5">نسخه 1.0.0</span>
+<h1 class="text-3xl md:text-5xl font-bold leading-tight mb-5">یک تجربه مدرن برای مدیریت آسان‌تر</h1>
+<p class="text-slate-500 dark:text-slate-300 text-base md:text-lg leading-8">قالب فارسی و راست‌چین Rayan Cloud با صفحات مدیریتی و حساب کاربری، طراحی واکنش‌گرا و قابلیت تغییر پوسته روشن و تاریک.</p>
+<div class="flex flex-wrap justify-center gap-3 mt-8"><a href="admin/dashboard.html" class="rounded-xl px-6 py-3 text-white font-bold" style="background:linear-gradient(110deg,#1769ff,#7655f5)">مشاهده داشبورد</a><a href="auth/login.html" class="rounded-xl px-6 py-3 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 font-bold">صفحه ورود</a></div>
+</section>
+<section class="grid md:grid-cols-2 gap-6">
+<article class="bg-white dark:bg-slate-900 rounded-2xl p-6 border border-slate-200 dark:border-slate-700"><h2 class="font-bold text-lg mb-4">بخش مدیریت</h2><div class="grid sm:grid-cols-2 gap-3"><a class="link-card" href="admin/dashboard.html"><span>داشبورد اصلی</span><b>←</b></a><a class="link-card" href="admin/users.html"><span>مدیریت کاربران</span><b>←</b></a><a class="link-card" href="admin/roles.html"><span>نقش‌ها و دسترسی‌ها</span><b>←</b></a><a class="link-card" href="admin/activity-logs.html"><span>گزارش فعالیت‌ها</span><b>←</b></a><a class="link-card" href="admin/settings.html"><span>تنظیمات سایت</span><b>←</b></a><a class="link-card" href="admin/profile.html"><span>پروفایل مدیر</span><b>←</b></a></div></article>
+<article class="bg-white dark:bg-slate-900 rounded-2xl p-6 border border-slate-200 dark:border-slate-700"><h2 class="font-bold text-lg mb-4">صفحات حساب کاربری</h2><div class="grid sm:grid-cols-2 gap-3"><a class="link-card" href="auth/login.html"><span>ورود به حساب</span><b>←</b></a><a class="link-card" href="auth/register.html"><span>ثبت‌نام</span><b>←</b></a><a class="link-card" href="auth/google.html"><span>ورود با گوگل</span><b>←</b></a><a class="link-card" href="auth/forgot-password.html"><span>بازیابی رمز عبور</span><b>←</b></a><a class="link-card" href="auth/verify-email.html"><span>تأیید ایمیل</span><b>←</b></a></div></article>
+</section>
+<p class="text-center text-xs text-slate-400 mt-10">Rayan Cloud · نسخه 1.0.0</p>
+</main>
+<script src="assets/theme.js"></script><script>document.getElementById('theme-toggle').addEventListener('click',function(){var d=document.documentElement.classList.toggle('dark');try{localStorage.setItem('rayan_theme',d?'dark':'light')}catch(e){}this.textContent=d?'☀':'☾'});document.getElementById('theme-toggle').textContent=document.documentElement.classList.contains('dark')?'☀':'☾';</script>
+</body></html>

@@ -1,0 +1,240 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ایجاد حساب کاربری — رایان کلود</title>
+  
+
+<link rel="stylesheet" href="../assets/global.css">
+<script>
+(function(){try{var t=localStorage.getItem('rayan_theme');if(t==='dark')document.documentElement.classList.add('dark');else document.documentElement.classList.remove('dark');}catch(e){}})();
+</script>
+
+  
+  
+  
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('rayan_theme');
+        if (saved === 'dark') document.documentElement.classList.add('dark');
+      } catch (e) {}
+    })();
+  </script>
+
+
+<link rel="stylesheet" href="../assets/tailwind-lite.css"><link rel="stylesheet" href="../assets/rayan-theme.css"></head>
+<body class="bg-light-surface text-light-on-surface dark:bg-dark-surface dark:text-dark-on-surface font-body antialiased transition-colors duration-state-change">
+  <div class="min-h-screen flex flex-col justify-between" data-stitch-vh="min-h-screen===min-h-screen">
+    <!-- Top Header -->
+    <header class="w-full max-w-6xl mx-auto px-gutter-md sm:px-gutter-lg py-gutter-md flex items-center justify-between">
+      <a href="../admin/dashboard.html" class="flex items-center gap-gutter-sm focus-visible:outline-none">
+        <div class="w-10 h-10 rounded-md bg-primary-blue/95 border border-secondary-blue/40 shadow-md shadow-primary-blue/20 flex items-center justify-center text-light-on-primary">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"></path>
+          </svg>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">رایان کلود</span>
+          <span class="text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">پلتفرم مدیریت ابری</span>
+        </div>
+      </a>
+
+      <button id="theme-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="تغییر تم روشن و تاریک" class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-low hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface shadow-sm transition-colors duration-state-change">
+        <span id="theme-icon" class="material-symbols-outlined text-[20px]">dark_mode</span>
+      </button>
+    </header>
+
+    <!-- Main Centered Card -->
+    <main class="flex-1 flex items-center justify-center px-gutter-md py-gutter-lg">
+      <div class="w-full max-w-[460px] bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant rounded-lg p-gutter-lg sm:p-gutter-xl shadow-sm">
+        <div class="mb-gutter-lg text-center">
+          <h1 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface mb-gutter-xs" data-design-text-token="headline-md">ایجاد حساب کاربری</h1>
+          <p class="text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+            در کمتر از یک دقیقه حساب خود را بسازید و به ابزارهای ابری دسترسی پیدا کنید.
+          </p>
+        </div>
+
+        <div id="register-error-banner" role="alert" class="hidden mb-gutter-md p-gutter-md rounded-md bg-light-error-container dark:bg-dark-error-container border border-light-error/30 dark:border-dark-error/30 flex items-start gap-gutter-sm">
+          <span class="material-symbols-outlined text-[20px] text-light-on-error-container dark:text-dark-on-error-container shrink-0 mt-0.5">error</span>
+          <p id="register-error-text" class="text-body-sm text-light-on-error-container dark:text-dark-on-error-container" data-design-text-token="body-sm">لطفاً تمام فیلدهای الزامی را به‌درستی تکمیل کنید.</p>
+        </div>
+
+        <form id="register-form" novalidate class="flex flex-col gap-gutter-md">
+          <!-- Full Name -->
+          <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-md">نام و نام خانوادگی</span>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined absolute right-3 text-[20px] text-light-on-surface-variant dark:text-dark-on-surface-variant pointer-events-none" aria-hidden="true">person</span>
+              <input id="reg-name" type="text" required placeholder="مثال: سارا محمدی" class="w-full pr-10 pl-gutter-md py-gutter-sm min-h-11 rounded-md bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant text-body-md text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant/70 focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 transition-colors">
+            </div>
+            <span id="reg-name-error" class="hidden text-body-sm text-light-error dark:text-dark-error" data-design-text-token="body-sm">وارد کردن نام و نام خانوادگی الزامی است.</span>
+          </label>
+
+          <!-- Email -->
+          <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-md">آدرس ایمیل</span>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined absolute right-3 text-[20px] text-light-on-surface-variant dark:text-dark-on-surface-variant pointer-events-none" aria-hidden="true">mail</span>
+              <input id="reg-email" type="email" required dir="ltr" inputmode="email" placeholder="name@company.ir" class="w-full pr-10 pl-gutter-md py-gutter-sm min-h-11 rounded-md bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant text-body-md text-right text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant/70 focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 transition-colors">
+            </div>
+            <span id="reg-email-error" class="hidden text-body-sm text-light-error dark:text-dark-error" data-design-text-token="body-sm">آدرس ایمیل معتبر وارد کنید.</span>
+          </label>
+
+          <!-- Password + Strength Meter -->
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="reg-password" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-md">رمز عبور</label>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined absolute right-3 text-[20px] text-light-on-surface-variant dark:text-dark-on-surface-variant pointer-events-none" aria-hidden="true">lock</span>
+              <input id="reg-password" type="password" required dir="ltr" placeholder="حداقل ۸ کاراکتر" class="w-full pr-10 pl-11 py-gutter-sm min-h-11 rounded-md bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant text-body-md text-right text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant/70 focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 transition-colors">
+              <button type="button" id="toggle-reg-pwd" aria-label="نمایش رمز عبور" class="absolute left-2 w-8 h-8 rounded-sm flex items-center justify-center text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface">
+                <span id="reg-pwd-icon" class="material-symbols-outlined text-[20px]">visibility</span>
+              </button>
+            </div>
+            <!-- Password Strength Bar -->
+            <div class="mt-1 flex flex-col gap-1">
+              <div class="grid grid-cols-4 gap-1.5 h-1.5">
+                <div id="str-1" class="rounded-full bg-light-surface-container dark:bg-dark-surface-container transition-colors"></div>
+                <div id="str-2" class="rounded-full bg-light-surface-container dark:bg-dark-surface-container transition-colors"></div>
+                <div id="str-3" class="rounded-full bg-light-surface-container dark:bg-dark-surface-container transition-colors"></div>
+                <div id="str-4" class="rounded-full bg-light-surface-container dark:bg-dark-surface-container transition-colors"></div>
+              </div>
+              <div class="flex items-center justify-between">
+                <span class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">قدرت رمز عبور:</span>
+                <span id="str-label" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">وارد نشده</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Confirm Password -->
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="reg-confirm" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-md">تکرار رمز عبور</label>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined absolute right-3 text-[20px] text-light-on-surface-variant dark:text-dark-on-surface-variant pointer-events-none" aria-hidden="true">verified_user</span>
+              <input id="reg-confirm" type="password" required dir="ltr" placeholder="تکرار رمز عبور" class="w-full pr-10 pl-11 py-gutter-sm min-h-11 rounded-md bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant text-body-md text-right text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant/70 focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 transition-colors">
+              <button type="button" id="toggle-reg-confirm" aria-label="نمایش تکرار رمز عبور" class="absolute left-2 w-8 h-8 rounded-sm flex items-center justify-center text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface">
+                <span id="reg-confirm-icon" class="material-symbols-outlined text-[20px]">visibility</span>
+              </button>
+            </div>
+            <span id="reg-confirm-error" class="hidden text-body-sm text-light-error dark:text-dark-error" data-design-text-token="body-sm">رمز عبور و تکرار آن یکسان نیستند.</span>
+          </div>
+
+          <!-- Terms -->
+          <div class="flex flex-col gap-1">
+            <label class="inline-flex items-start gap-gutter-sm cursor-pointer select-none">
+              <input type="checkbox" id="reg-terms" class="mt-1 w-4 h-4 rounded border-light-outline dark:border-dark-outline text-light-primary focus:ring-light-primary/30 bg-light-surface dark:bg-dark-surface">
+              <span class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant leading-relaxed" data-design-text-token="body-sm">
+                <a href="#terms" class="text-light-primary dark:text-dark-secondary hover:underline font-medium">قوانین و مقررات</a> و <a href="#privacy" class="text-light-primary dark:text-dark-secondary hover:underline font-medium">حریم خصوصی</a> رایان کلود را می‌پذیرم.
+              </span>
+            </label>
+            <span id="reg-terms-error" class="hidden text-body-sm text-light-error dark:text-dark-error" data-design-text-token="body-sm">پذیرش قوانین و مقررات الزامی است.</span>
+          </div>
+
+          <!-- Primary Blue Glassmorphic Submit -->
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm min-h-12 rounded-md bg-primary-blue/95 hover:bg-primary-blue active:scale-[0.99] backdrop-blur-md border border-secondary-blue/40 text-light-on-primary shadow-lg shadow-primary-blue/20 transition-all duration-state-change">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">ایجاد حساب کاربری</span>
+          </button>
+
+          <div class="relative flex items-center py-gutter-xs">
+            <div class="flex-grow border-t border-light-outline-variant dark:border-dark-outline-variant"></div>
+            <span class="shrink mx-gutter-md text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">یا ثبت‌نام سریع</span>
+            <div class="flex-grow border-t border-light-outline-variant dark:border-dark-outline-variant"></div>
+          </div>
+
+          <!-- Google Signup -->
+          <a href="google.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm min-h-11 rounded-md bg-light-surface dark:bg-dark-surface hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface shadow-sm transition-colors duration-state-change">
+            <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17z"></path>
+              <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24z"></path>
+              <path fill="#FBBC05" d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14z"></path>
+              <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96z"></path>
+            </svg>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">ثبت‌نام با حساب گوگل</span>
+          </a>
+        </form>
+
+        <div class="mt-gutter-lg pt-gutter-md border-t border-light-outline-variant dark:border-dark-outline-variant text-center">
+          <p class="text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">
+            قبلاً ثبت‌نام کرده‌اید؟
+            <a href="login.html" class="font-label text-label-lg text-light-primary dark:text-dark-secondary hover:underline mr-1" data-design-text-token="label-lg">ورود به حساب کاربری</a>
+          </p>
+        </div>
+      </div>
+    </main>
+
+    <footer class="w-full max-w-6xl mx-auto px-gutter-md py-gutter-md text-center">
+      <p class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">© ۱۴۰۵ رایان کلود — تمامی حقوق محفوظ است.</p>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var toggleBtn = document.getElementById('theme-toggle');
+      var themeIcon = document.getElementById('theme-icon');
+      function syncIcon() {
+        themeIcon.textContent = document.documentElement.classList.contains('dark') ? '☀' : '☾';
+      }
+      syncIcon();
+      toggleBtn.addEventListener('click', function () {
+        var isDark = document.documentElement.classList.toggle('dark');
+        try { localStorage.setItem('rayan_theme', isDark ? 'dark' : 'light'); } catch (e) {}
+        syncIcon();
+      });
+
+      function bindToggle(btnId, inputId, iconId) {
+        var b = document.getElementById(btnId);
+        var inp = document.getElementById(inputId);
+        var ic = document.getElementById(iconId);
+        b.addEventListener('click', function () {
+          var h = inp.type === 'password';
+          inp.type = h ? 'text' : 'password';
+          ic.textContent = h ? '⊘' : '◉';
+        });
+      }
+      bindToggle('toggle-reg-pwd', 'reg-password', 'reg-pwd-icon');
+      bindToggle('toggle-reg-confirm', 'reg-confirm', 'reg-confirm-icon');
+
+      var pwd = document.getElementById('reg-password');
+      var bars = [document.getElementById('str-1'), document.getElementById('str-2'), document.getElementById('str-3'), document.getElementById('str-4')];
+      var strLabel = document.getElementById('str-label');
+
+      pwd.addEventListener('input', function () {
+        var v = pwd.value;
+        var score = 0;
+        if (v.length >= 8) score++;
+        if (/[A-Z]/.test(v) && /[a-z]/.test(v)) score++;
+        if (/[0-9]/.test(v)) score++;
+        if (/[^A-Za-z0-9]/.test(v)) score++;
+
+        var colors = ['bg-light-error dark:bg-dark-error', 'bg-light-warning dark:bg-dark-warning', 'bg-secondary-blue', 'bg-light-success dark:bg-dark-success'];
+        var labels = ['ضعیف', 'متوسط', 'خوب', 'بسیار قوی'];
+
+        bars.forEach(function (bar, i) {
+          bar.className = 'rounded-full transition-colors ' + (i < score ? colors[score - 1] : 'bg-light-surface-container dark:bg-dark-surface-container');
+        });
+        strLabel.textContent = v.length === 0 ? 'وارد نشده' : labels[Math.max(0, score - 1)];
+      });
+
+      document.getElementById('register-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        var ok = true;
+        var n = document.getElementById('reg-name');
+        var em = document.getElementById('reg-email');
+        var cf = document.getElementById('reg-confirm');
+        var tr = document.getElementById('reg-terms');
+
+        if (!n.value.trim()) { document.getElementById('reg-name-error').classList.remove('hidden'); ok = false; } else { document.getElementById('reg-name-error').classList.add('hidden'); }
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em.value.trim())) { document.getElementById('reg-email-error').classList.remove('hidden'); ok = false; } else { document.getElementById('reg-email-error').classList.add('hidden'); }
+        if (pwd.value.length < 8 || pwd.value !== cf.value) { document.getElementById('reg-confirm-error').classList.remove('hidden'); ok = false; } else { document.getElementById('reg-confirm-error').classList.add('hidden'); }
+        if (!tr.checked) { document.getElementById('reg-terms-error').classList.remove('hidden'); ok = false; } else { document.getElementById('reg-terms-error').classList.add('hidden'); }
+
+        var banner = document.getElementById('register-error-banner');
+        if (!ok) { banner.classList.remove('hidden'); return; }
+        banner.classList.add('hidden');
+        window.location.href = 'verify-email.html';
+      });
+    })();
+  </script>
+
+
+<script src="../assets/theme.js"></script></body></html>
